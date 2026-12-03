@@ -37,11 +37,11 @@ K-means clustering of 18,919 small areas on eight features (log dwelling density
 
 | Phase | Status |
 |---|---|
-| 1. Business Understanding | Drafted |
-| 2. Data Understanding | Not started |
-| 3. Data Preparation | Not started |
-| 4. Modelling | Not started |
-| 5. Evaluation | Not started |
-| 6. Deployment & Reflection | Not started |
-| Paper | Not started |
-| AI Collaboration Statement | Not started |
+| 1. Business Understanding | Complete |
+| 2. Data Understanding | Complete |
+| 3. Data Preparation | Complete |
+| 4. Modelling | Complete |
+| 5. Evaluation | Complete |
+| 6. Deployment & Reflection | Complete |
+| Paper | Complete |
+| AI Collaboration Statement | Complete |

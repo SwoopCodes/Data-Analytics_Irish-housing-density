@@ -2,7 +2,7 @@
 
 This log records significant AI interactions for the AIAS Level 3 requirement. It feeds the 300–500 word AI Collaboration Statement at the end of the notebook.
 
-**Tool:** Claude (Anthropic), model Claude Opus 5.5, used through claude.ai (text and voice).
+**Tool:** Claude (Anthropic) models Opus 5.5 and Sonnet 5.5, plus Claude Code CLI. Used via claude.ai (text and voice) and local terminal.
 
 | Date | Task | Representative prompt | What the AI produced | What I checked, changed or decided |
 |---|---|---|---|---|
